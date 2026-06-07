@@ -466,4 +466,4 @@ The Kafela Hadith API is designed to be discoverable by developers, researchers,
 
 ---
 
-*Last Updated: 2025 | Version 2.0 | Kafela Hadith API*
+*Last Updated: 2026 | Version 2.0 | Kafela Hadith API*
